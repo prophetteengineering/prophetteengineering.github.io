@@ -523,8 +523,8 @@ footer { border-top: 1px solid var(--line); }
           <div><h3>Bell nozzle trade study</h3><p>Five bell lengths in RPA and CFD. The team adopted my 80% bell.</p><span class="fgo">Read the study</span></div>
         </a>
         <a class="fcard" href="#manifold">
-          <img src="img/mf-hotspot.jpg" alt="" width="1491" height="566" loading="lazy">
-          <div><h3>COPV pressurant manifold</h3><p>CAD, drawing, hand calculations and FEA. Cleared for the machine shop.</p><span class="fgo">See the analysis</span></div>
+          <img src="img/mc-facemill.jpg" alt="" width="1400" height="1050" loading="lazy">
+          <div><h3>COPV pressurant manifold</h3><p>CAD, drawing, hand calculations, FEA, and now machining it myself.</p><span class="fgo">See the build</span></div>
         </a>
         <a class="fcard" href="#stratos-static-fire">
           <img src="img/sf-engine-front.jpg" alt="" width="1400" height="1050" loading="lazy" style="object-position: 50% 40%">
@@ -675,7 +675,7 @@ footer { border-top: 1px solid var(--line); }
     <div class="wrap">
       <div class="sec-head"><h2>Right now</h2><p>What I'm working on this semester.</p></div>
       <div class="now">
-        <div><h3>Machining the manifold</h3><p>The shop request is approved. Next is a practice part on the manual mill, then the flight part and a hydrostatic proof test.</p></div>
+        <div><h3>Machining the manifold</h3><p>Faced, deburred and first port tapped on the manual mill. The rest of the ports in January once the SAE J1926 tooling arrives, then a hydrostatic proof test. If it passes, this block flies.</p></div>
         <div><h3>Cooling the chamber wall</h3><p>My model says a heat-sink wall fails in under a second, so I'm working out how much film cooling the engine needs.</p></div>
         <div><h3>Upper fluids for a new airframe</h3><p>Re-laying out the upper fluid system around the new manifold for a 9 in airframe with three stringers.</p></div>
       </div>
@@ -932,8 +932,8 @@ footer { border-top: 1px solid var(--line); }
     <a class="back" href="#projects">&larr; All projects</a>
     <p class="kicker">Beach Launch Team, Fluids. Theseus 2</p>
     <h1>COPV pressurant manifold</h1>
-    <p class="sum">A custom manifold that mounts directly on the rocket's high-pressure nitrogen tank and feeds every downstream line. I took it from interface definition through CAD, drawing, hand calculations and FEA, and it is now cleared for the machine shop.</p>
-    <p class="did"><span>What I did</span>Defined the interfaces, built the CAD and drawing, ran the hand calculations and FEA, and got it cleared for machining.</p>
+    <p class="sum">A custom manifold that mounts directly on the rocket's high-pressure nitrogen tank and feeds every downstream line. I took it from interface definition through CAD, drawing, hand calculations and FEA, and I'm now machining it myself on a manual mill.</p>
+    <p class="did"><span>What I did</span>Defined the interfaces, built the CAD and drawing, ran the hand calculations and FEA, and started machining the part myself, inspecting it against my own drawing.</p>
     <dl class="facts">
       <div><dt>Role</dt><dd>Design lead</dd></div>
       <div><dt>Timeline</dt><dd>October 2026 to present</dd></div>
@@ -1089,13 +1089,38 @@ footer { border-top: 1px solid var(--line); }
       <p class="cap">The model is linear, so stress scales directly with pressure from the 4,000 psi solution. The local peak reaches yield at about 5,500 psi. Above that the bar is an upper bound, for the reasons given above.</p>
     </div>
 
+    <h2>Machining</h2>
+    <p>I'm machining the part myself on a manual mill in the CSULB MAE shop, working from my own drawing, BLT-FL-001, with minimal help from the shop technician. It's the first hardware I've made, and it's intended as the flight part if it passes testing. So far I have squared and faced the 6061-T6 block to the drawing's envelope with a face mill, broken and deburred every edge (note 2 on the drawing), and drilled and tapped the 9/16-18 UNF port opposite the COPV port. The remaining port features need specialized SAE J1926 port tooling, so that work continues in January 2027, followed by the proof test.</p>
+    <figure class="vid">
+      <video controls preload="none" playsinline muted poster="img/mc-reel-poster.jpg"><source src="media/manifold-machining.mp4" type="video/mp4"></video>
+      <figcaption class="cap">Facing the block, drilling, tapping the port, and deburring the edges. 30 seconds, no sound.</figcaption>
+    </figure>
+    <div class="figrow photos">
+      <figure class="fig"><div class="frame"><button class="zoom" type="button"><img src="img/mc-facemill.jpg" alt="Face mill over the aluminum manifold block clamped in a Kurt vise, with chips around it" width="1400" height="1050" loading="lazy"></button></div><figcaption class="cap">Facing the block in the vise.</figcaption></figure>
+      <figure class="fig"><div class="frame"><button class="zoom" type="button"><img src="img/mc-drilled.jpg" alt="Drilled port in the manifold block, still clamped in the vise" width="1400" height="1050" loading="lazy"></button></div><figcaption class="cap">The drilled port before tapping.</figcaption></figure>
+      <figure class="fig"><div class="frame"><button class="zoom" type="button"><img src="img/mc-tapped.jpg" alt="Close view of the tapped 9/16-18 UNF port in the manifold block" width="1400" height="1050" loading="lazy"></button></div><figcaption class="cap">The tapped 9/16-18 UNF port.</figcaption></figure>
+      <figure class="fig"><div class="frame"><button class="zoom" type="button"><img src="img/mc-finished.jpg" alt="The faced manifold block with its tapped port, on the bench" width="1400" height="1050" loading="lazy"></button></div><figcaption class="cap">The block so far, off the mill.</figcaption></figure>
+    </div>
+    <h3>Inspection against the drawing</h3>
+    <div class="tw"><table>
+      <thead><tr><th>Dimension</th><th class="num">Drawing (in)</th><th class="num">Tolerance (in)</th><th class="num">Measured (in)</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>Block width</td><td class="num">1.90</td><td class="num">&plusmn;0.01</td><td class="num">1.903 to 1.907</td><td>In tolerance</td></tr>
+        <tr><td>Block height</td><td class="num">1.40</td><td class="num">&plusmn;0.01</td><td class="num">1.4005 to 1.4008</td><td>In tolerance</td></tr>
+      </tbody>
+    </table></div>
+    <div class="figrow photos">
+      <figure class="fig"><div class="frame"><button class="zoom" type="button"><img src="img/mc-inspect-140.jpg" alt="Digital caliper reading 1.4005 inches across the block, set on the printed drawing" width="1400" height="1050" loading="lazy"></button></div><figcaption class="cap">1.4005 in against the 1.40 in callout.</figcaption></figure>
+      <figure class="fig"><div class="frame"><button class="zoom" type="button"><img src="img/mc-inspect-190.jpg" alt="Digital caliper reading 1.9035 inches across the block, set on the printed drawing" width="1400" height="1050" loading="lazy"></button></div><figcaption class="cap">1.9035 in against the 1.90 in callout.</figcaption></figure>
+    </div>
+
     <h2>Where it stands</h2>
     <ul>
       <li>Resolved: the fluids lead signed off on the 1.38 local peak with the R.010 to .015 in edge break called out at all four port intersections.</li>
       <li>Still open: modeling the edge break in FEA to measure how much it lowers the peak. The finer mesh runs into the student license node limit.</li>
       <li>Fallbacks if the proof test shows a problem: 7075-T6 (a safety factor near 2.9 at the same peak) or a lower proof pressure. A lower proof would also suit the COPV fitting, which is rated to 5,000 psi.</li>
       <li>Still to do on the analysis: a hand check of thread shear and a nonlinear case at proof pressure.</li>
-      <li>The machine shop request is approved. The plan is a 6061 practice part, then the flight part, on a manual mill, followed by a hydrostatic proof test with dimensional checks before and after.</li>
+      <li>Machining is under way (above). The remaining ports continue in January 2027 once the SAE J1926 port tooling is available, followed by a hydrostatic proof test with dimensional checks before and after. If the part passes, it becomes the flight manifold.</li>
     </ul>
 
     <p><a class="btn" href="#manifold-report">Read the stress analysis report</a></p>
@@ -1560,10 +1585,10 @@ footer { border-top: 1px solid var(--line); }
     <p class="kicker">Resume</p>
     <h1>Resume</h1>
     <p class="sum">One page, current as of November 2026.<span class="pdf-alt"> For a PDF copy, email <a href="mailto:prophette.engineering@gmail.com">prophette.engineering@gmail.com</a>.</span></p>
-    <div class="btns pdf-dl" hidden><a class="btn" href="files/Demetrius_Prophette_Resume.pdf?v=15" download="Demetrius_Prophette_Resume.pdf">Download PDF</a><a class="btn alt" href="files/Demetrius_Prophette_Resume.pdf?v=15" target="_blank" rel="noopener">Open in new tab</a></div>
+    <div class="btns pdf-dl" hidden><a class="btn" href="files/Demetrius_Prophette_Resume.pdf?v=16" download="Demetrius_Prophette_Resume.pdf">Download PDF</a><a class="btn alt" href="files/Demetrius_Prophette_Resume.pdf?v=16" target="_blank" rel="noopener">Open in new tab</a></div>
   </div></div>
   <div class="sec"><div class="wrap">
-    <img class="resume-img" src="img/resume-1.png?v=15" alt="One-page resume of Demetrius Prophette. The same content is covered on the About and project pages." width="1275" height="1650">
+    <img class="resume-img" src="img/resume-1.png?v=16" alt="One-page resume of Demetrius Prophette. The same content is covered on the About and project pages." width="1275" height="1650">
   </div></div>
 </div>
 
